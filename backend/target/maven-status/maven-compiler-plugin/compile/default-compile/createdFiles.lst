@@ -1,0 +1,8 @@
+com\midialog\controller\MediaController.class
+com\midialog\domain\MediaItem.class
+com\midialog\domain\MediaItem$MediaItemBuilder.class
+com\midialog\service\MediaService.class
+com\midialog\repository\MediaItemRepository.class
+com\midialog\dto\MediaRequest.class
+com\midialog\exception\GlobalExceptionHandler.class
+com\midialog\BackendApplication.class
